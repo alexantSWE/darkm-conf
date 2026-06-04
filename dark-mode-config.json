@@ -1,0 +1,9 @@
+{
+  "forceDark": [
+    "myanimelist.net/animelist",
+  ],
+  "exclude": [
+    "github.com",
+    "youtube.com"
+  ]
+}
